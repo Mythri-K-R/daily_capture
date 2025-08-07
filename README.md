@@ -1,4 +1,5 @@
 DailyCapture
+
 DailyCapture is a personal photo journal app built with Flutter. It provides a clean, modern calendar interface to help you capture and organize memories by day. You can add photos to today or future dates and get local notifications to remind you of your planned captures.
 
 ✨ Features
@@ -59,12 +60,4 @@ Run the app:
 
 flutter run
 
-📸 Screenshots
-(You can add screenshots or a GIF of the app here.)
 
-💡 Future Improvements
-Photo Captions: Allow users to add captions or notes to their photos.
-
-Search Functionality: Implement a search feature to find photos by date or keyword.
-
-Customizable Notifications: Let users change the time of the daily reminder notification.
